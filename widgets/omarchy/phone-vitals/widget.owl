@@ -1,0 +1,15 @@
+widget "phone-vitals" {
+  meta { description: "Compact phone clock and day progress glance"; version: "1.0"; license: "MIT"; category: "system" }
+  size: 2x2
+  source now = clock every 30s
+  let hour = num(fmtTime(now, "H"))
+  let minute = num(fmtTime(now, "m"))
+  let pct = num((hour * 60 + minute) * 100 / 1440)
+  Column {
+    gap: 4
+    Text { text: "DAY PULSE"; fontSize: 9; color: muted }
+    Text { text: fmtTime(now, "HH:mm"); fontSize: 22; color: foreground }
+    Text { text: str(pct) + "% elapsed"; fontSize: 11; color: accent }
+    Text { text: fmtTime(now, "EEE d MMM"); fontSize: 10; color: muted }
+  }
+}

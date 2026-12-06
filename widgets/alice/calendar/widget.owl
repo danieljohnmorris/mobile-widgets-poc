@@ -1,0 +1,11 @@
+widget "calendar" {
+  meta { description: "Community fork calendar fixture for cross-store namespace testing"; version: "2.0"; license: "MIT"; category: "productivity" }
+  size: 3x3
+  source now = clock every 60s
+  Column {
+    gap: 4
+    Text { text: "POC · " + fmtTime(now, "MMMM yyyy"); style: small; color: accent }
+    Text { text: fmtTime(now, "EEEE d"); fontSize: 18; color: foreground }
+    Text { text: "Collision fixture (alice/calendar)"; fontSize: 10; color: muted }
+  }
+}

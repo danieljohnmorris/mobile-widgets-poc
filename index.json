@@ -1,0 +1,57 @@
+{
+  "format": 1,
+  "name": "Omarchy Mobile POC Store",
+  "widgets": [
+    {
+      "id": "alice/calendar",
+      "name": "Calendar",
+      "author": "alice",
+      "description": "Community fork calendar fixture for cross-store namespace testing",
+      "version": "2.0",
+      "category": "productivity",
+      "license": "MIT",
+      "size": [
+        3,
+        3
+      ],
+      "owl": "widgets/alice/calendar/widget.owl",
+      "sha256": "ec1cbfd2c08aef150f654ab24491443cf214d2deb955097dc42b559127262e70",
+      "preview": "widgets/alice/calendar/preview.png",
+      "previewSha256": "4378b37671f3873b37bddb02c1a12e9d9d683c3705575e96034d88d6db5d216e"
+    },
+    {
+      "id": "omarchy/phone-vitals",
+      "name": "Phone Vitals",
+      "author": "omarchy",
+      "description": "Compact phone clock and day progress glance",
+      "version": "1.0",
+      "category": "system",
+      "license": "MIT",
+      "size": [
+        2,
+        2
+      ],
+      "owl": "widgets/omarchy/phone-vitals/widget.owl",
+      "sha256": "e13fbfa2d2a9a124531af6a7e9be0776a849e30414bf0108cdb0f637ed3cc6ea",
+      "preview": "widgets/omarchy/phone-vitals/preview.png",
+      "previewSha256": "b94b1d6228f77130ff3e58f74f91f7a81acb6729d0c11539d983cdf6cf5a882d"
+    },
+    {
+      "id": "omarchy/world-pulse",
+      "name": "World Pulse",
+      "author": "omarchy",
+      "description": "Wide strip showing local time and ISO week",
+      "version": "1.0",
+      "category": "time",
+      "license": "MIT",
+      "size": [
+        4,
+        1
+      ],
+      "owl": "widgets/omarchy/world-pulse/widget.owl",
+      "sha256": "f83ad44f6c4f4123af6e353648828bd009297a55fcda9456cc654d27ddb6ce3c",
+      "preview": "widgets/omarchy/world-pulse/preview.png",
+      "previewSha256": "309582a87684bb2532d1e5fc6cee55210206b26b33449d2641f719873b9f9ecb"
+    }
+  ]
+}

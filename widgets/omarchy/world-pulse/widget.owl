@@ -1,0 +1,14 @@
+widget "world-pulse" {
+  meta { description: "Wide strip showing local time and ISO week"; version: "1.0"; license: "MIT"; category: "time" }
+  size: 4x1
+  source now = clock every 30s
+  Row {
+    gap: 10
+    Text { text: fmtTime(now, "HH:mm"); fontSize: 20; color: foreground }
+    Column {
+      gap: 2
+      Text { text: fmtTime(now, "EEEE, MMMM d"); fontSize: 11; color: accent }
+      Text { text: "UTC" + fmtTime(now, "xxx") + " · Community POC"; fontSize: 9; color: muted }
+    }
+  }
+}
