@@ -45,8 +45,11 @@ def main() -> int:
             "category": meta["category"],
             "license": meta["license"],
             "size": meta["size"],
-            "owl": rel_owl,
+            "path": rel_owl,
             "sha256": hashlib.sha256(raw).hexdigest(),
+            "owl": 1,
+            "commands": [],
+            "requires": {},
         }
         if preview_path.is_file():
             entry["preview"] = preview_path.relative_to(ROOT).as_posix()
